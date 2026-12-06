@@ -1,0 +1,6 @@
+# Planner demo
+Fictional data only. No live account or sync implemented. Local storage is for demo only, not an authoritative register. Do not enter real tasks. Run `node test.mjs` for model tests. Serve locally with `python -m http.server 8000` and open localhost:8000.
+## Deploy demo
+Create a new GitHub repository (e.g. planner-demo), upload these files at root, commit to main. Settings > Pages > Deploy from a branch > main > /(root) > Save. Open the published HTTPS URL from Pages. On Pixel Chrome, open menu (three dots), choose Add to home screen > Install (or Install app), confirm. Open Planner from launcher. Visit online once before offline testing.
+## Proposed production migration (not implemented)
+Keep original workbook intact. Reconcile all sheets and rows with user, preserve source IDs, raw status, priorities, notes, dates and unknown dates. Add planned date, order, revision and completion date fields. Preserve original workbook as private archive. Proposed private Google Sheet with authenticated backend enforcing revision checks on every mutation; ChatGPT must use same mutation path, not direct unchecked writes. Verify connector access and permissions before choosing backend. No real data in GitHub. Test authenticated two-client round trip and conflicts before approval and cutover. Demo tests are not a live integration test.
