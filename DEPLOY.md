@@ -8,3 +8,5 @@ Sign in with Google, paste your private register URL when prompted. Access token
 - The sheet remains private. Only the sheet ID is stored locally; the access token and register contents stay in memory. No Google secret or data is stored in GitHub. Sign out clears the token and task display and revokes the token; Change sheet lets you replace the saved ID.
 - A disabled API, insufficient OAuth scope, inaccessible sheet, blocked popup, and expired session now have separate recovery messages when Google supplies the relevant error reason. Successful connection means the register was actually read.
 - To update an installed PWA, open it online, close it, and reopen it; the shell cache is now v6.
+
+Release check: the new deployment shows a Change sheet button in the header. If it is absent, GitHub Pages has not yet published v6 or the browser still has the prior shell.
